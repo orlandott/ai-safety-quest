@@ -1,4 +1,4 @@
-/* AI Safety Quest — shared interactions */
+/* AI Safety Quest shared interactions */
 
 (function () {
   "use strict";
