@@ -1,0 +1,92 @@
+{
+  "blocks": [
+    {
+      "type": "cards",
+      "background": "gray",
+      "spacing": "roomy",
+      "eyebrow": "Who it's for",
+      "heading": "We target these calls at people who:",
+      "items": [
+        {
+          "icon": "warning",
+          "color": "sky",
+          "title": "Take the risk seriously",
+          "body": "Believe AI may pose a catastrophic risk: harm on a large scale including widespread damage, loss of life, and suffering."
+        },
+        {
+          "icon": "book",
+          "color": "azure",
+          "title": "Know the basics",
+          "body": "Have a basic understanding of what is meant by AI safety and AI alignment."
+        },
+        {
+          "icon": "pencil",
+          "color": "deep",
+          "title": "Plan to contribute",
+          "body": "Are planning on volunteering or working in the field."
+        }
+      ],
+      "footnote": "Our calls are open to people at every career stage. We've supported over 400 people so far: students contemplating what to do for a master's or PhD, early career professionals looking for entry-level roles, mid- and late-career professionals wanting to transition, and people looking to volunteer alongside other commitments.",
+      "footnoteSize": "normal"
+    },
+    {
+      "type": "timeline",
+      "spacing": "normal",
+      "eyebrow": "How a call goes",
+      "heading": "The call will last 30 to 45 minutes.",
+      "items": [
+        {
+          "title": "Where you are",
+          "body": "We will start by looking at what you've done so far and at your current plan for getting into AI safety."
+        },
+        {
+          "title": "Your questions",
+          "body": "After that, we'll discuss your uncertainties and help with any questions you might have."
+        },
+        {
+          "title": "Next steps",
+          "body": "We set some clear next steps together to help you further along."
+        }
+      ]
+    },
+    {
+      "type": "prose",
+      "anchor": "prepare",
+      "background": "gray",
+      "spacing": "normal",
+      "eyebrow": "Before you apply",
+      "heading": "Come prepared, get more out of it.",
+      "intro": "Our advisors are volunteers, and a call goes much further when you have already done the groundwork. Please work through these three steps before you apply.",
+      "parts": [
+        {
+          "heading": "1. Start with the basics",
+          "body": "Before booking a call, make sure to **familiarize yourself with the problems of superintelligent AI first** by reading this [introduction from Wait But Why](https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html) and the Machine Intelligence Research Institute's [overview of the problem](https://intelligence.org/the-problem/).\n\nWe also recommend you **subscribe to the [AI Safety Events and Training newsletter](https://aisafetyeventsandtraining.substack.com/)** to stay up-to-date on training opportunities and fellowships, and to [Transformer News](https://www.transformernews.ai/) for a weekly update of what is going on in AI safety and transformative AI."
+        },
+        {
+          "heading": "2. Go a level deeper",
+          "body": "After you have done this, you are in good shape to book a call. We can provide the most value to advisees who have already engaged more deeply with the problem by doing one of the following:\n\n- **Join a course** by [BlueDot Impact](https://bluedot.org/), [Lens Academy](https://lensacademy.org/) and AI Safety Collab. We recommend starting with BlueDot's 2 hour [Future of AI course](https://bluedot.org/courses), then applying to their [AGI Strategy course](https://bluedot.org/courses) and Lens Academy's [Superintelligence 101 course](https://lensacademy.org/course).\n- **[The AI Safety Atlas](https://ai-safety-atlas.com/), chapters 1 to 4,** is a comprehensive, cohesive textbook explaining the basics of technical and governance risks, problems and solutions in AI safety."
+        },
+        {
+          "heading": "3. Keep exploring",
+          "body": "Once you have looked through the above, [AISafety.com](https://www.aisafety.com/) has a comprehensive overview of all resources to get into AI safety, including upcoming events, fellowships, funding opportunities and local communities. **If you are interested in working in AI safety**, check out [80,000 Hours' career reviews](https://80000hours.org/career-reviews/) of relevant careers."
+        }
+      ],
+      "button": { "label": "I've done this — apply for a call", "url": "#apply" }
+    },
+    {
+      "type": "cta",
+      "anchor": "apply",
+      "spacing": "normal",
+      "heading": "Apply for a 1:1 Navigation Call.",
+      "intro": "Free, and open to people at every career stage.",
+      "buttons": [
+        {
+          "label": "Apply for a call",
+          "url": "https://airtable.com/appivl9MILJ2LvPeh/pag19Kpx6OaYCdFgd/form",
+          "style": "solid"
+        }
+      ],
+      "footnote": "Haven't done the reading yet? [Start with preparing for a call](#prepare) — it's what makes the call worth your time."
+    }
+  ]
+}

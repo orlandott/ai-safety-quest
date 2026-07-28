@@ -1,0 +1,43 @@
+{
+  "blocks": [
+    {
+      "type": "cards",
+      "background": "gray",
+      "spacing": "roomy",
+      "items": [
+        {
+          "icon": "compass",
+          "color": "sky",
+          "title": "More calls",
+          "body": "Your support lets our volunteer navigators speak to more people finding their path into AI safety."
+        },
+        {
+          "icon": "heart",
+          "color": "azure",
+          "title": "Free for everyone",
+          "body": "Every call, resource, and program stays free for anyone who wants to help with AI safety."
+        },
+        {
+          "icon": "check",
+          "color": "deep",
+          "title": "Handled securely",
+          "body": "Giving goes through Every.org via our fiscal sponsor, Alignment Ecosystem Development."
+        }
+      ],
+      "footnote": "Prefer to give time instead? [Volunteer with us](volunteer.html).",
+      "footnoteSize": "small"
+    },
+    {
+      "type": "cta",
+      "spacing": "normal",
+      "heading": "Every gift points someone the way.",
+      "buttons": [
+        {
+          "label": "Donate on Every.org",
+          "url": "https://www.every.org/alignment-ecosystem-development/f/ai-safety-quest",
+          "style": "solid"
+        }
+      ]
+    }
+  ]
+}

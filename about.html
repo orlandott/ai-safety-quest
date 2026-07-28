@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230ab4ff'/%3E%3Cstop offset='.5' stop-color='%230071e3'/%3E%3Cstop offset='1' stop-color='%230a3d91'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M32 10l6 16 16 6-16 6-6 16-6-16-16-6 16-6z' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="about">
 
   <header class="site-nav">
     <div class="nav-inner">
@@ -40,67 +40,15 @@
       </div>
     </section>
 
-    <!-- Story -->
-    <section class="tight">
-      <div class="container split">
-        <div class="reveal">
-          <div class="section-head left">
-            <span class="eyebrow">Our story</span>
-            <h2>Started in early 2023.</h2>
-          </div>
-          <p>We gathered around <a href="https://www.every.org/alignment-ecosystem-development" target="_blank" rel="noopener">Alignment Ecosystem Development</a> and started Quest in early 2023. Since then, we have run mentorship for emerging AI safety talent, organised Quest Parties to help people learn about AI safety together, and taken over 400 navigation calls.</p>
-          <p>Please feel free to email us at <a href="mailto:hello@aisafety.quest"><strong>hello at aisafety dot quest</strong></a>.</p>
+    <!-- Editable sections, built from content/about.json -->
+    <div data-blocks></div>
+    <noscript>
+      <section class="tight">
+        <div class="container">
+          <p class="sub center">This page needs JavaScript to show the rest of its content. You can reach us at <a href="mailto:hello@aisafety.quest">hello@aisafety.quest</a>.</p>
         </div>
-        <div class="stats" style="grid-template-columns: repeat(2, 1fr); gap: 40px 16px;" data-stagger>
-          <div class="stat reveal"><b>400+</b><span>navigation calls</span></div>
-          <div class="stat reveal"><b>2023</b><span>started early</span></div>
-          <div class="stat reveal"><b>100%</b><span>volunteer-run</span></div>
-          <div class="stat reveal"><b>$0</b><span>always free</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Team -->
-    <section id="team" class="bg-gray">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Current team members</span>
-          <h2>The people behind Quest.</h2>
-        </div>
-        <div class="grid-3" data-stagger>
-          <article class="card reveal">
-            <div class="avatar tile-sky">C</div>
-            <h3>Chris</h3>
-            <p>Works part-time in IT and cybersecurity. He is interested in AI governance, making vegetarian Indian dals, and inline skating.</p>
-          </article>
-          <article class="card reveal">
-            <div class="avatar tile-azure">M</div>
-            <h3>Mick</h3>
-            <p>Operations manager with experience in AI safety, theatre and software development. He likes to social dance, play music with people, and make the Quest systems run smoother.</p>
-          </article>
-          <article class="card reveal">
-            <div class="avatar tile-deep">R</div>
-            <h3>Ricky</h3>
-            <p>A manager for a team of developer advocates. When he's not fiddling with the Quest logo, you can find him on a rugby pitch or tending his balcony garden.</p>
-          </article>
-        </div>
-        <p class="sub center reveal" style="max-width: 720px; margin: 48px auto 0;">AI Safety Quest is the result of the work of many alumni volunteers, some of whom now work in AI safety communications, governance, operations, and technical research, and have founded their own organizations in AI safety.</p>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section>
-      <div class="container">
-        <div class="panel panel-grad reveal">
-          <h2>We'll point the way.</h2>
-          <p class="sub">Book a free call, or join the team behind them.</p>
-          <div class="cta-row">
-            <a class="btn btn-white btn-lg" href="navigation-calls.html#prepare">Apply for a call</a>
-            <a class="link-plain" href="volunteer.html">Volunteer with us ›</a>
-          </div>
-        </div>
-      </div>
-    </section>
+      </section>
+    </noscript>
 
   </main>
 
@@ -149,6 +97,7 @@
     </div>
   </footer>
 
+  <script src="render.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
