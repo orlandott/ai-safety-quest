@@ -2,56 +2,78 @@
   "blocks": [
     {
       "type": "split",
-      "spacing": "tight",
       "eyebrow": "Our story",
       "heading": "Started in early 2023.",
-      "body": "We gathered around [Alignment Ecosystem Development](https://www.every.org/alignment-ecosystem-development) and started Quest in early 2023. Since then, we have run mentorship for emerging AI safety talent, organised Quest Parties to help people learn about AI safety together, and taken over 400 navigation calls.\n\nPlease feel free to email us at [**hello at aisafety dot quest**](mailto:hello@aisafety.quest).",
+      "body": "We gathered around [Alignment Ecosystem Development](https://www.every.org/alignment-ecosystem-development) and started Quest in early 2023. Since then, we have run mentorship for emerging AI safety talent, organised Quest Parties to help people learn about AI safety together, and taken over 400 navigation calls.\n\nPlease feel free to email us at **[hello at aisafety dot quest](mailto:hello@aisafety.quest)**.",
       "stats": [
-        { "value": "400+", "label": "navigation calls" },
-        { "value": "2023", "label": "started early" },
-        { "value": "100%", "label": "volunteer-run" },
-        { "value": "$0", "label": "always free" }
-      ]
+        {
+          "value": "400+",
+          "label": "navigation calls"
+        },
+        {
+          "value": "2023",
+          "label": "started early"
+        },
+        {
+          "value": "100%",
+          "label": "volunteer-run"
+        },
+        {
+          "value": "$0",
+          "label": "always free"
+        }
+      ],
+      "background": "white",
+      "spacing": "tight"
     },
     {
       "type": "people",
-      "anchor": "team",
-      "background": "gray",
-      "spacing": "normal",
       "eyebrow": "Current team members",
       "heading": "The people behind Quest.",
       "items": [
         {
           "name": "Chris",
+          "bio": "Works part-time in IT and cybersecurity. He is interested in AI governance, making vegetarian Indian dals, and inline skating.",
           "initial": "C",
-          "color": "sky",
-          "bio": "Works part-time in IT and cybersecurity. He is interested in AI governance, making vegetarian Indian dals, and inline skating."
+          "color": "brand"
         },
         {
           "name": "Mick",
+          "bio": "Operations manager with experience in AI safety, theatre and software development. He likes to social dance, play music with people, and make the Quest systems run smoother.",
           "initial": "M",
-          "color": "azure",
-          "bio": "Operations manager with experience in AI safety, theatre and software development. He likes to social dance, play music with people, and make the Quest systems run smoother."
+          "color": "azure"
         },
         {
           "name": "Ricky",
+          "bio": "A manager for a team of developer advocates. When he's not fiddling with the Quest logo, you can find him on a rugby pitch or tending his balcony garden.",
           "initial": "R",
-          "color": "deep",
-          "bio": "A manager for a team of developer advocates. When he's not fiddling with the Quest logo, you can find him on a rugby pitch or tending his balcony garden."
+          "color": "deep"
         }
       ],
       "footnote": "AI Safety Quest is the result of the work of many alumni volunteers, some of whom now work in AI safety communications, governance, operations, and technical research, and have founded their own organizations in AI safety.",
-      "footnoteSize": "normal"
+      "footnoteSize": "normal",
+      "background": "gray",
+      "spacing": "normal",
+      "anchor": "team"
     },
     {
       "type": "cta",
-      "spacing": "normal",
       "heading": "We'll point the way.",
       "intro": "Book a free call, or join the team behind them.",
       "buttons": [
-        { "label": "Apply for a call", "url": "navigation-calls.html#prepare", "style": "solid" },
-        { "label": "Volunteer with us ›", "url": "volunteer.html", "style": "plain" }
-      ]
+        {
+          "label": "Apply for a call",
+          "url": "navigation-calls.html#prepare",
+          "style": "solid"
+        },
+        {
+          "label": "Volunteer with us ›",
+          "url": "volunteer.html",
+          "style": "plain"
+        }
+      ],
+      "background": "white",
+      "spacing": "normal"
     }
   ]
 }
