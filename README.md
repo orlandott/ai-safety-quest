@@ -33,6 +33,6 @@ python3 -m http.server 8000
 
 ## Before launch
 
-- The two "apply" buttons (navigation call on `navigation-calls.html#apply`, volunteer on `volunteer.html#apply`) currently point at aisafety.quest as placeholders. Swap in the real application form URLs (marked with `TODO` comments in the HTML).
+- The navigation call "apply" button (`navigation-calls.html#apply`) points at the Airtable application form. The volunteer button (`volunteer.html#apply`) still points at aisafety.quest as a placeholder — swap in the real form URL (marked with a `TODO` comment in the HTML).
 - The BlueDot course links point at bluedot.org; deep-link the exact Future of AI and AGI Strategy course pages if desired.
 - Update the `400+` figure if the current number is higher.
