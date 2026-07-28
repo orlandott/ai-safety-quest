@@ -413,6 +413,8 @@ h3 { font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.01e
 .panel-grad h2 { color: #fff; }
 .panel-grad .sub { color: rgba(255, 255, 255, 0.85); }
 .panel-grad .link-plain { color: #fff; font-weight: 500; }
+.panel-grad .small-print { color: rgba(255, 255, 255, 0.8); }
+.panel-grad .small-print a { color: #fff; text-decoration: underline; }
 
 /* ---------- resource tiles ---------- */
 
