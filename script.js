@@ -26,19 +26,14 @@
     });
   }
 
-  // Scroll-reveal with stagger
-  var reveals = document.querySelectorAll(".reveal");
+  // Scroll-reveal with stagger.
+  // Runs at load and again whenever render.js adds blocks, so sections built
+  // from content/*.json animate exactly like hand-written ones.
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var io = null;
 
-  if (reduced || !("IntersectionObserver" in window)) {
-    reveals.forEach(function (el) { el.classList.add("in"); });
-  } else {
-    document.querySelectorAll("[data-stagger]").forEach(function (parent) {
-      parent.querySelectorAll(".reveal").forEach(function (el, i) {
-        el.style.transitionDelay = i * 90 + "ms";
-      });
-    });
-    var io = new IntersectionObserver(
+  if (!reduced && "IntersectionObserver" in window) {
+    io = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
@@ -49,8 +44,22 @@
       },
       { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
     );
-    reveals.forEach(function (el) { io.observe(el); });
   }
+
+  function wireReveals() {
+    document.querySelectorAll("[data-stagger]").forEach(function (parent) {
+      parent.querySelectorAll(".reveal").forEach(function (el, i) {
+        el.style.transitionDelay = i * 90 + "ms";
+      });
+    });
+    document.querySelectorAll(".reveal:not([data-observed])").forEach(function (el) {
+      el.setAttribute("data-observed", "");
+      if (io) { io.observe(el); } else { el.classList.add("in"); }
+    });
+  }
+
+  wireReveals();
+  document.addEventListener("quest:rendered", wireReveals);
 
   // Footer year
   document.querySelectorAll("[data-year]").forEach(function (el) {

@@ -1,0 +1,400 @@
+# Pages CMS configuration for the AI Safety Quest site.
+#
+# This describes the editing forms the team sees at app.pagescms.org. Each
+# page below maps to one file in content/, and each "section" maps to a block
+# that render.js turns into HTML.
+#
+# The blue "&name" markers and "*name" references are YAML shorthand for
+# "reuse the thing defined above", so every page offers the same sections
+# without repeating this file five times.
+#
+# Reference: https://pagescms.org/docs
+
+media:
+  input: assets
+  output: /assets
+  categories: [image]
+
+content:
+  - name: home
+    label: Home page
+    description: The front page at aisafety.quest
+    type: file
+    path: content/index.json
+    format: json
+    fields: &page_fields
+      - name: blocks
+        label: Sections
+        description: The sections of this page, top to bottom. Drag to reorder.
+        type: block
+        blockKey: type
+        list:
+          collapsible:
+            collapsed: true
+        blocks:
+          # ---------------------------------------------------------- cards
+          - name: cards
+            label: Cards row
+            fields:
+              - &f_eyebrow
+                name: eyebrow
+                label: Small label above the heading
+                type: string
+                required: false
+              - &f_heading
+                name: heading
+                label: Heading
+                type: string
+                required: false
+              - &f_intro
+                name: intro
+                label: Intro paragraph
+                type: text
+                required: false
+              - name: items
+                label: Cards
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                fields:
+                  - name: title
+                    label: Card title
+                    type: string
+                  - name: body
+                    label: Card text
+                    type: text
+                  - &f_icon
+                    name: icon
+                    label: Icon
+                    type: select
+                    default: compass
+                    options:
+                      values:
+                        - { value: compass, label: Compass }
+                        - { value: layers, label: Layers }
+                        - { value: check, label: Tick }
+                        - { value: warning, label: Warning triangle }
+                        - { value: book, label: Open book }
+                        - { value: pencil, label: Pencil }
+                        - { value: pen, label: Pen }
+                        - { value: people, label: People }
+                        - { value: megaphone, label: Megaphone }
+                        - { value: chart, label: Chart }
+                        - { value: heart, label: Heart }
+                        - { value: sparkle, label: Sparkle }
+                  - &f_color
+                    name: color
+                    label: Icon colour
+                    type: select
+                    default: sky
+                    options:
+                      values:
+                        - { value: sky, label: Sky blue }
+                        - { value: azure, label: Azure }
+                        - { value: deep, label: Deep blue }
+                        - { value: brand, label: Full gradient }
+              - &f_button
+                name: button
+                label: Button under the cards
+                description: Leave both boxes empty for no button.
+                type: object
+                required: false
+                fields:
+                  - name: label
+                    label: Button text
+                    type: string
+                    required: false
+                  - name: url
+                    label: Button link
+                    type: string
+                    required: false
+              - &f_footnote
+                name: footnote
+                label: Closing note
+                description: Optional paragraph under the section.
+                type: text
+                required: false
+              - &f_footnote_size
+                name: footnoteSize
+                label: Closing note size
+                type: select
+                default: normal
+                options:
+                  values:
+                    - { value: normal, label: Normal }
+                    - { value: small, label: Small }
+              - &f_background
+                name: background
+                label: Background
+                type: select
+                default: white
+                options:
+                  values:
+                    - { value: white, label: White }
+                    - { value: gray, label: Light grey }
+              - &f_spacing
+                name: spacing
+                label: Spacing
+                type: select
+                default: normal
+                options:
+                  values:
+                    - { value: normal, label: Normal }
+                    - { value: tight, label: Close to the section above }
+                    - { value: raised, label: Extra space above }
+                    - { value: roomy, label: Extra space above and below }
+              - &f_anchor
+                name: anchor
+                label: Link name
+                description: >-
+                  Lets other links jump straight to this section, for example
+                  "apply" makes it reachable at /page.html#apply. Leave empty
+                  unless something links here.
+                type: string
+                required: false
+
+          # --------------------------------------------------------- people
+          - name: people
+            label: Team members
+            fields:
+              - *f_eyebrow
+              - *f_heading
+              - *f_intro
+              - name: items
+                label: People
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                fields:
+                  - name: name
+                    label: Name
+                    type: string
+                  - name: bio
+                    label: Short bio
+                    type: text
+                  - name: photo
+                    label: Photo
+                    description: Optional. Without one, the circle shows their initial.
+                    type: image
+                    required: false
+                  - name: initial
+                    label: Initial
+                    description: Shown when there is no photo. Defaults to the first letter of the name.
+                    type: string
+                    required: false
+                  - *f_color
+              - *f_footnote
+              - *f_footnote_size
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ---------------------------------------------------------- stats
+          - name: stats
+            label: Statistics row
+            fields:
+              - name: items
+                label: Statistics
+                type: object
+                list: true
+                fields:
+                  - name: value
+                    label: Big number
+                    type: string
+                  - name: label
+                    label: Label underneath
+                    type: string
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ------------------------------------------------------- timeline
+          - name: timeline
+            label: Numbered steps
+            fields:
+              - *f_eyebrow
+              - *f_heading
+              - *f_intro
+              - name: items
+                label: Steps
+                description: Numbered automatically, in this order.
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                fields:
+                  - name: title
+                    label: Step title
+                    type: string
+                  - name: body
+                    label: Step text
+                    type: text
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ---------------------------------------------------------- prose
+          - name: prose
+            label: Text section
+            fields:
+              - *f_eyebrow
+              - *f_heading
+              - *f_intro
+              - name: parts
+                label: Text blocks
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                fields:
+                  - name: heading
+                    label: Sub-heading
+                    type: string
+                    required: false
+                  - name: body
+                    label: Text
+                    type: rich-text
+              - *f_button
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ------------------------------------------------------ resources
+          - name: resources
+            label: Topic grid
+            fields:
+              - *f_eyebrow
+              - *f_heading
+              - *f_intro
+              - name: items
+                label: Topics
+                type: object
+                list:
+                  collapsible:
+                    collapsed: true
+                fields:
+                  - name: title
+                    label: Topic title
+                    type: string
+                  - name: body
+                    label: Topic description
+                    type: text
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ---------------------------------------------------------- split
+          - name: split
+            label: Text beside statistics
+            fields:
+              - *f_eyebrow
+              - *f_heading
+              - name: body
+                label: Text
+                type: rich-text
+              - name: stats
+                label: Statistics on the right
+                type: object
+                list: true
+                fields:
+                  - name: value
+                    label: Big number
+                    type: string
+                  - name: label
+                    label: Label underneath
+                    type: string
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ------------------------------------------------------ statement
+          - name: statement
+            label: Big quote panel
+            fields:
+              - name: text
+                label: Statement
+                description: Wrap words in == == to give them the blue gradient.
+                type: text
+              - name: link
+                label: Link underneath
+                type: object
+                required: false
+                fields:
+                  - name: label
+                    label: Link text
+                    type: string
+                    required: false
+                  - name: url
+                    label: Link address
+                    type: string
+                    required: false
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+          # ------------------------------------------------------------ cta
+          - name: cta
+            label: Call to action band
+            fields:
+              - *f_heading
+              - *f_intro
+              - name: buttons
+                label: Buttons
+                type: object
+                list: true
+                fields:
+                  - name: label
+                    label: Button text
+                    type: string
+                  - name: url
+                    label: Button link
+                    type: string
+                  - name: style
+                    label: Style
+                    type: select
+                    default: solid
+                    options:
+                      values:
+                        - { value: solid, label: Solid button }
+                        - { value: plain, label: Plain text link }
+              - name: footnote
+                label: Small print under the buttons
+                type: text
+                required: false
+              - *f_background
+              - *f_spacing
+              - *f_anchor
+
+  - name: navigation-calls
+    label: Navigation Calls page
+    description: How calls work, who they are for, and how to prepare
+    type: file
+    path: content/navigation-calls.json
+    format: json
+    fields: *page_fields
+
+  - name: volunteer
+    label: Volunteer page
+    description: Open roles and writing topics
+    type: file
+    path: content/volunteer.json
+    format: json
+    fields: *page_fields
+
+  - name: about
+    label: About page
+    description: Our story and the current team
+    type: file
+    path: content/about.json
+    format: json
+    fields: *page_fields
+
+  - name: donate
+    label: Donate page
+    description: Why to give and where the money goes
+    type: file
+    path: content/donate.json
+    format: json
+    fields: *page_fields

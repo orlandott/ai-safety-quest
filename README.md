@@ -16,7 +16,32 @@ Same structure as the original site:
 
 ## Stack
 
-Zero dependencies: hand-written HTML, one shared `styles.css`, one shared `script.js` (nav blur, mobile menu, scroll-reveal). System font stack (SF Pro on Apple devices), inline SVG icons, SVG data-URI favicon. Deployable on any static host (GitHub Pages, Netlify, Cloudflare Pages).
+Zero dependencies and no build step: hand-written HTML, one shared `styles.css`, one shared `script.js` (nav blur, mobile menu, scroll-reveal). System font stack (SF Pro on Apple devices), inline SVG icons, SVG data-URI favicon. Deployable on any static host (GitHub Pages, Netlify, Cloudflare Pages).
+
+## Editable content
+
+Each page keeps its nav, hero and footer in HTML, and builds the sections
+below the hero from `content/<page>.json`. `render.js` turns those blocks
+into the same markup the pages previously had hand-written, so the team can
+add, remove and reorder sections without touching HTML.
+
+| File | Purpose |
+| --- | --- |
+| `content/*.json` | One file per page, a list of blocks |
+| `render.js` | Builds the blocks into markup; also holds the icon set |
+| `.pages.yml` | The editing forms shown by [Pages CMS](https://pagescms.org) |
+| `assets/` | Images uploaded through the CMS |
+| `docs/editing-the-site.md` | Plain-language guide for non-technical editors |
+
+Block types: `cards`, `people`, `stats`, `timeline`, `prose`, `resources`,
+`split`, `statement`, `cta`. Every type is available on every page.
+
+To add a block type, add a builder to `BLOCKS` in `render.js` and a matching
+entry under `blocks:` in `.pages.yml`. To add an icon, add its paths to
+`ICONS` and its name to the two `icon` dropdowns in `.pages.yml`.
+
+Because the content is fetched at runtime, pages must be served over HTTP
+rather than opened as `file://`.
 
 ## Design system
 
@@ -36,3 +61,5 @@ python3 -m http.server 8000
 - The navigation call "apply" button (`navigation-calls.html#apply`) points at the Airtable application form, and the volunteer button (`volunteer.html#apply`) at the Fillout volunteer form.
 - The BlueDot course links point at bluedot.org; deep-link the exact Future of AI and AGI Strategy course pages if desired.
 - Update the `400+` figure if the current number is higher.
+- Connect the repository at [app.pagescms.org](https://app.pagescms.org) and add the team as collaborators so they can edit.
+- The "I've done this — apply for a call" button contains an em dash, which is at odds with the no-em-dashes note above. It came in with the apply-flow change and has been left as-is.

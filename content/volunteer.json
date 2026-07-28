@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "type": "cards",
+      "background": "gray",
+      "spacing": "roomy",
+      "eyebrow": "Open roles",
+      "heading": "We are currently looking for:",
+      "intro": "AI safety requires collaboration across diverse perspectives and backgrounds. We welcome those who share our concern for AI as catastrophic risk, regardless of your background.",
+      "items": [
+        {
+          "icon": "compass",
+          "color": "sky",
+          "title": "Coaching",
+          "body": "We are always looking for more navigators so we can speak to more people. This role suits those who already have AI safety context and feel comfortable advising others on entering the field. No specific domain expertise is required. You will have 2 to 6 calls of 30 to 45 minutes a week with advisees. We provide training and resources you can share."
+        },
+        {
+          "icon": "people",
+          "color": "azure",
+          "title": "Community Management",
+          "body": "Make our Discord server a friendly and informative place to be, organize events, and share opportunities to create an online hub for AI safety. You will have a lot of autonomy in how to execute this."
+        },
+        {
+          "icon": "megaphone",
+          "color": "deep",
+          "title": "Public Outreach",
+          "body": "Help us reach more people to raise awareness about the risks of AI and about our programs and resources. This can take the form of social media management, but if you'd rather do outreach in a different way, such as talks, partnerships or a specific campaign, bring the idea and you can run with it."
+        },
+        {
+          "icon": "chart",
+          "color": "brand",
+          "title": "Increasing Our Impact",
+          "body": "You will own our feedback loop and make us improve our offering. For example, you might analyze our post-call survey responses, figure out where advisees get stuck or drop off, and present concrete improvements to the team. No background in data analysis needed."
+        },
+        {
+          "icon": "pen",
+          "color": "sky",
+          "title": "Writing and Research",
+          "body": "Help us write blog posts and new resources for others to find their way into AI safety. You do not need any AI safety knowledge, as long as you are willing to do research. Our team can provide feedback and a platform to share your work."
+        }
+      ]
+    },
+    {
+      "type": "resources",
+      "spacing": "normal",
+      "eyebrow": "Writing and Research",
+      "heading": "Topics we'd love covered.",
+      "intro": "If Writing and Research appeals to you, here are some topics we are interested in covering. You can also bring your own ideas.",
+      "items": [
+        {
+          "title": "Operations Projects",
+          "body": "What are good projects that people can do to prove their skills in operations?"
+        },
+        {
+          "title": "Entrepreneurship",
+          "body": "When should you start a new organization versus starting a project versus joining an existing organization?"
+        },
+        {
+          "title": "Volunteering",
+          "body": "What are good opportunities for people to volunteer in AI safety, outside of advocacy?"
+        },
+        {
+          "title": "Comparing Fellowships and Courses",
+          "body": "Demystify all the AI safety courses and fellowships by comparing them and explaining what would be suitable for people in their position."
+        },
+        {
+          "title": "Comparing Potential Roles",
+          "body": "Compare various kinds of open roles in AI safety to help people narrow down where to apply."
+        },
+        {
+          "title": "Demystify AI Safety Hiring Culture",
+          "body": "AI safety has its own culture, which extends to hiring, such as a fondness of test tasks. Explain how recruitment differs from other fields people might be entering from."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "anchor": "apply",
+      "spacing": "tight",
+      "heading": "Interested in helping out?",
+      "intro": "If you are interested in any of these, please apply. We'd love to have you.",
+      "buttons": [
+        { "label": "Apply here", "url": "https://forms.fillout.com/t/1aGg6NptN7us", "style": "solid" },
+        { "label": "Or email us ›", "url": "mailto:hello@aisafety.quest", "style": "plain" }
+      ]
+    }
+  ]
+}
