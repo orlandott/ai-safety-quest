@@ -1,6 +1,6 @@
 # AI Safety Quest website redesign
 
-A modern, Apple-inspired redesign of [aisafety.quest](https://aisafety.quest/): mostly white, generous whitespace, big tight typography, and soft ombre gradient accents. The copy stays close to the original site (lightly simplified), and the site contains no em dashes by request.
+A modern, Apple-inspired redesign of [aisafety.quest](https://aisafety.quest/): mostly white, generous whitespace, big tight typography, and one blue accent used sparingly. The copy stays close to the original site (lightly simplified), and the site contains no em dashes by request.
 
 ## Pages
 
@@ -46,7 +46,10 @@ rather than opened as `file://`.
 ## Design system
 
 - **Palette (Apple):** white `#ffffff`, light gray `#f5f5f7`, ink `#1d1d1f`, secondary `#6e6e73`, hairline `#d2d2d7`, action blue `#0071e3`
-- **Ombre accents:** `#0090f7 > #5e5ce6 > #bf5af2 > #ff375f` (brand), plus warm (`#ff375f > #ff9f0a`) and cool (`#00c7be > #0090f7`) variants, used for gradient text, icon tiles, stat numbers, aurora backgrounds, and the CTA bands
+- **One accent:** everything that used to carry its own gradient (eyebrows, stat numbers, icon tiles, step numbers, avatars) is now flat `#0071e3`, or a 10% tint of it behind icons. Icon tiles have a single appearance rather than four.
+- **One gradient**, `--grad-brand`, kept for two moments per page at most: the hero headline and the call-to-action band. The hero also has a soft blurred wash behind it.
+- **Vertical rhythm:** `--gap-md`/`--gap-lg`/`--gap-xl` drive the three CMS spacing options. Each section sets the same padding above and below, and neighbouring sections that share a background collapse the gap between them so it is never paid twice.
+- **Motion:** scroll reveals animate `translate`, hovers animate `transform`, deliberately different properties so neither cancels the other out. Elements with their own hover transition must include `var(--t-reveal)` in their transition list.
 - Pill buttons (980px radius), 28 to 36px card radii, translucent blurred sticky nav, `prefers-reduced-motion` respected
 
 ## Preview locally
@@ -62,4 +65,3 @@ python3 -m http.server 8000
 - The BlueDot course links point at bluedot.org; deep-link the exact Future of AI and AGI Strategy course pages if desired.
 - Update the `400+` figure if the current number is higher.
 - Connect the repository at [app.pagescms.org](https://app.pagescms.org) and add the team as collaborators so they can edit.
-- The "I've done this — apply for a call" button contains an em dash, which is at odds with the no-em-dashes note above. It came in with the apply-flow change and has been left as-is.

@@ -3,25 +3,22 @@
     {
       "type": "cards",
       "background": "gray",
-      "spacing": "roomy",
+      "spacing": "normal",
       "eyebrow": "Who it's for",
       "heading": "We target these calls at people who:",
       "items": [
         {
           "icon": "warning",
-          "color": "sky",
           "title": "Take the risk seriously",
           "body": "Believe AI may pose a catastrophic risk: harm on a large scale including widespread damage, loss of life, and suffering."
         },
         {
           "icon": "book",
-          "color": "azure",
           "title": "Know the basics",
           "body": "Have a basic understanding of what is meant by AI safety and AI alignment."
         },
         {
           "icon": "pencil",
-          "color": "deep",
           "title": "Plan to contribute",
           "body": "Are planning on volunteering or working in the field."
         }
@@ -71,7 +68,10 @@
           "body": "Once you have looked through the above, [AISafety.com](https://www.aisafety.com/) has a comprehensive overview of all resources to get into AI safety, including upcoming events, fellowships, funding opportunities and local communities. **If you are interested in working in AI safety**, check out [80,000 Hours' career reviews](https://80000hours.org/career-reviews/) of relevant careers."
         }
       ],
-      "button": { "label": "I've done this — apply for a call", "url": "#apply" }
+      "button": {
+        "label": "I've done this, apply for a call",
+        "url": "#apply"
+      }
     },
     {
       "type": "cta",

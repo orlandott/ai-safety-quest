@@ -29,8 +29,6 @@
     sparkle: '<path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/>'
   };
 
-  var TILES = { sky: "tile-sky", azure: "tile-azure", deep: "tile-deep", brand: "tile-brand" };
-
   /* ------------------------------------------------------------ utilities */
 
   function esc(value) {
@@ -130,10 +128,6 @@
     return '<svg viewBox="0 0 24 24" aria-hidden="true">' + paths + "</svg>";
   }
 
-  function tile(color) {
-    return TILES[color] || TILES.sky;
-  }
-
   /* The heading group shared by most blocks. Omitted entirely when empty, so
      a section can be just a row of cards. */
   function sectionHead(block, align) {
@@ -180,12 +174,17 @@
     },
 
     cards: function (block) {
+      /* "inline" puts the icon on the title's line, which keeps cards
+         carrying a long paragraph from opening with a band of space. */
+      var cardClass = block.iconStyle === "inline" ? "card icon-inline reveal" : "card reveal";
       var cards = (block.items || [])
         .map(function (item) {
           return (
-            '<article class="card reveal">' +
-            '<div class="icon-tile ' + tile(item.color) + '">' + icon(item.icon) + "</div>" +
+            '<article class="' + cardClass + '">' +
+            '<div class="card-head">' +
+            '<div class="icon-tile">' + icon(item.icon) + "</div>" +
             "<h3>" + line(item.title) + "</h3>" +
+            "</div>" +
             "<p>" + line(item.body) + "</p>" +
             "</article>"
           );
@@ -206,12 +205,12 @@
         .map(function (item) {
           var face = item.photo
             ? '<div class="avatar has-photo"><img src="' + esc(item.photo) + '" alt="' + esc(item.name) + '"></div>'
-            : '<div class="avatar ' + tile(item.color) + '">' +
+            : '<div class="avatar">' +
               esc((item.initial || item.name || "?").trim().charAt(0).toUpperCase()) +
               "</div>";
           return (
-            '<article class="card reveal">' + face +
-            "<h3>" + line(item.name) + "</h3>" +
+            '<article class="card reveal">' +
+            '<div class="person-head">' + face + "<h3>" + line(item.name) + "</h3></div>" +
             "<p>" + line(item.bio) + "</p>" +
             "</article>"
           );
@@ -287,7 +286,6 @@
         : "";
       return (
         '<div class="container"><div class="panel panel-soft reveal">' +
-        '<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i></div>' +
         '<p class="panel-statement">' + line(block.text) + "</p>" +
         link +
         "</div></div>"
@@ -313,11 +311,13 @@
     }
   };
 
+  /* Spacing sets the space above and below a section together. "raised"
+     is an older name kept so existing content keeps rendering. */
   var SPACING = {
     normal: "",
+    raised: "",
     tight: "tight",
-    raised: "tight pad-top",
-    roomy: "tight pad-top pad-bottom"
+    roomy: "roomy"
   };
 
   function renderBlock(block) {

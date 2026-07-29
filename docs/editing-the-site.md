@@ -55,11 +55,23 @@ About page or a statistics row on the Donate page if you want to.
 **Icons come from a fixed set.** When you add a card you pick an icon from a
 dropdown: compass, layers, tick, warning triangle, open book, pencil, pen,
 people, megaphone, chart, heart, sparkle. They are drawn to match the site,
-which is why you cannot upload your own.
+which is why you cannot upload your own. They all share one blue, so a row of
+cards reads as a set rather than as a row of different colours.
+
+**Icon placement.** A cards row can put its icons above the titles or beside
+them. Beside is better when the cards carry a long paragraph, because the
+icon no longer costs a line of empty space at the top of every card. The
+Volunteer page uses beside; the shorter rows elsewhere use above.
+
+**Spacing.** Each section can be normal, tighter or roomier. Whichever you
+pick sets the space above and below together, so a section cannot end up
+squashed at the top and floating at the bottom. Two sections sharing the same
+background also share the gap between them rather than each adding their own.
 
 **Photos are optional.** On the team section, upload a headshot and it
-replaces the coloured circle. Without one, the circle shows the person's
-first initial. Uploaded images are stored in the site's `assets` folder.
+replaces the blue circle beside the person's name. Without one, the circle
+shows their first initial. Uploaded images are stored in the site's `assets`
+folder.
 
 **The `==` trick.** In the big quote panel, wrapping words in double equals
 signs gives them the blue gradient. So `we need ==many more people==

@@ -34,20 +34,17 @@
         {
           "name": "Chris",
           "bio": "Works part-time in IT and cybersecurity. He is interested in AI governance, making vegetarian Indian dals, and inline skating.",
-          "initial": "C",
-          "color": "sky"
+          "initial": "C"
         },
         {
           "name": "Mick",
           "bio": "Operations manager with experience in AI safety, theatre and software development. He likes to social dance, play music with people, and make the Quest systems run smoother.",
-          "initial": "M",
-          "color": "azure"
+          "initial": "M"
         },
         {
           "name": "Ricky",
           "bio": "A manager for a team of developer advocates. When he's not fiddling with the Quest logo, you can find him on a rugby pitch or tending his balcony garden.",
-          "initial": "R",
-          "color": "deep"
+          "initial": "R"
         }
       ],
       "footnote": "AI Safety Quest is the result of the work of many alumni volunteers, some of whom now work in AI safety communications, governance, operations, and technical research, and have founded their own organizations in AI safety.",

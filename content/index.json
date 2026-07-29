@@ -4,10 +4,22 @@
       "type": "stats",
       "spacing": "tight",
       "items": [
-        { "value": "400+", "label": "people helped" },
-        { "value": "2023", "label": "helping since" },
-        { "value": "100%", "label": "volunteer-run" },
-        { "value": "$0", "label": "always free" }
+        {
+          "value": "400+",
+          "label": "people helped"
+        },
+        {
+          "value": "2023",
+          "label": "helping since"
+        },
+        {
+          "value": "100%",
+          "label": "volunteer-run"
+        },
+        {
+          "value": "$0",
+          "label": "always free"
+        }
       ]
     },
     {
@@ -16,34 +28,37 @@
       "spacing": "normal",
       "eyebrow": "What we do",
       "heading": "Free 1-1 navigation calls.",
-      "intro": "AI Safety Quest offers free 1-1 navigation calls to help you find your path into AI safety. We listen, then point you to the courses, communities, and opportunities that fit you. Since 2023, we have helped over 400 people with our advice.",
+      "intro": "A 30 to 45 minute conversation with a volunteer who already knows the terrain, shaped around where you are right now.",
       "items": [
         {
           "icon": "compass",
-          "color": "sky",
           "title": "We listen",
           "body": "We get to know your interests, background and the unique challenges you are facing."
         },
         {
           "icon": "layers",
-          "color": "azure",
           "title": "We point the way",
           "body": "We direct you to the most relevant resources and communities in the ecosystem."
         },
         {
           "icon": "check",
-          "color": "deep",
           "title": "You leave with a plan",
           "body": "We set some clear next steps together to help you further along."
         }
       ],
-      "button": { "label": "See how navigation calls work", "url": "navigation-calls.html" }
+      "button": {
+        "label": "See how navigation calls work",
+        "url": "navigation-calls.html"
+      }
     },
     {
       "type": "statement",
-      "spacing": "raised",
+      "spacing": "normal",
       "text": "We are a team of volunteers who believe we need ==many more people== working on reducing the risk around AI.",
-      "link": { "label": "Learn more about us", "url": "about.html" }
+      "link": {
+        "label": "Learn more about us",
+        "url": "about.html"
+      }
     },
     {
       "type": "cta",
@@ -51,8 +66,16 @@
       "heading": "We'll point the way.",
       "intro": "Free 1-1 advice from people who know the terrain.",
       "buttons": [
-        { "label": "See how navigation calls work", "url": "navigation-calls.html", "style": "solid" },
-        { "label": "Or volunteer with us ›", "url": "volunteer.html", "style": "plain" }
+        {
+          "label": "See how navigation calls work",
+          "url": "navigation-calls.html",
+          "style": "solid"
+        },
+        {
+          "label": "Or volunteer with us ›",
+          "url": "volunteer.html",
+          "style": "plain"
+        }
       ]
     }
   ]
