@@ -83,17 +83,17 @@ content:
                         - { value: chart, label: Chart }
                         - { value: heart, label: Heart }
                         - { value: sparkle, label: Sparkle }
-                  - &f_color
-                    name: color
-                    label: Icon colour
-                    type: select
-                    default: sky
-                    options:
-                      values:
-                        - { value: sky, label: Sky blue }
-                        - { value: azure, label: Azure }
-                        - { value: deep, label: Deep blue }
-                        - { value: brand, label: Full gradient }
+              - name: iconStyle
+                label: Icon placement
+                description: >-
+                  Beside the title reads better when the cards carry a long
+                  paragraph, because it saves a line of empty space.
+                type: select
+                default: stacked
+                options:
+                  values:
+                    - { value: stacked, label: Above the title }
+                    - { value: inline, label: Beside the title }
               - &f_button
                 name: button
                 label: Button under the cards
@@ -136,14 +136,16 @@ content:
               - &f_spacing
                 name: spacing
                 label: Spacing
+                description: >-
+                  How much room the section gets. The space above and below
+                  always match, so sections cannot end up lopsided.
                 type: select
                 default: normal
                 options:
                   values:
                     - { value: normal, label: Normal }
-                    - { value: tight, label: Close to the section above }
-                    - { value: raised, label: Extra space above }
-                    - { value: roomy, label: Extra space above and below }
+                    - { value: tight, label: Tighter }
+                    - { value: roomy, label: Roomier }
               - &f_anchor
                 name: anchor
                 label: Link name
@@ -184,7 +186,6 @@ content:
                     description: Shown when there is no photo. Defaults to the first letter of the name.
                     type: string
                     required: false
-                  - *f_color
               - *f_footnote
               - *f_footnote_size
               - *f_background
