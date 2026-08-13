@@ -45,8 +45,9 @@ rather than opened as `file://`.
 
 ## Design system
 
-- **Palette (Apple):** white `#ffffff`, light gray `#f5f5f7`, ink `#1d1d1f`, secondary `#6e6e73`, hairline `#d2d2d7`, action blue `#0071e3`
-- **One accent:** everything that used to carry its own gradient (eyebrows, stat numbers, icon tiles, step numbers, avatars) is now flat `#0071e3`, or a 10% tint of it behind icons. Icon tiles have a single appearance rather than four.
+- **Palette:** white `#ffffff`, light gray `#f5f5f7`, ink `#1d1d1f`, secondary `#6e6e73`, hairline `#d2d2d7`, action green `#0d7d6e`. The neutrals stay Apple; the accent comes from the brand moodboard, which runs deep teal through mint.
+- **One accent:** everything that used to carry its own gradient (eyebrows, stat numbers, icon tiles, step numbers, avatars) is now flat `#0d7d6e`, or a 10% tint of it behind icons. Icon tiles have a single appearance rather than four. Body links use `#0b6b5f`, a step darker, so long-form text holds up.
+- **Contrast:** the accent carries white button labels and sits on white as small text, so it is pinned at 5.0:1 on white; `--link` is 6.4:1. Changing either means rechecking both, since each one does both jobs.
 - **One gradient**, `--grad-brand`, kept for two moments per page at most: the hero headline and the call-to-action band. The hero also has a soft blurred wash behind it.
 - **Vertical rhythm:** `--gap-md`/`--gap-lg`/`--gap-xl` drive the three CMS spacing options. Each section sets the same padding above and below, and neighbouring sections that share a background collapse the gap between them so it is never paid twice.
 - **Motion:** scroll reveals animate `translate`, hovers animate `transform`, deliberately different properties so neither cancels the other out. Elements with their own hover transition must include `var(--t-reveal)` in their transition list.
